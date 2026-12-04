@@ -1,9 +1,15 @@
 # dike-assets
 
 Models for DIKE: Oguta Lake, served to the game through jsDelivr:
-`https://cdn.jsdelivr.net/gh/benjamin4041/dike-assets@main/models/<file>.glb`
+`https://cdn.jsdelivr.net/gh/benjamin4041/dike-assets@<commit>/models/<file>.glb`
 
-| File | What it is | Compression |
-|---|---|---|
-| `models/treeman.glb` | The tree men of Ajo Ohia (rigged, 35 animations) | glTF-Transform: meshopt, WebP textures (max 2048 px) |
-| `models/catfish.glb` | Catfish in Oguta Lake (rigged, Swim and Idle) | glTF-Transform: meshopt, WebP textures (max 2048 px) |
+All models are web-ready GLB files compressed with glTF-Transform (meshopt geometry, WebP
+textures up to 2048 px). Rigs and animations are kept.
+
+| Group | Files |
+|---|---|
+| Heroes and NPCs | `drumborn`, `adaeze`, `nneugo`, `eze`, `obi`, `ben`, `boy`, `iche`, `oldwoman`, `priest`, `bushbaby`, `lion` |
+| Enemies | `warrior`, `witch`, `bigsword`, `dualsword`, `mace`, `serpentwoman`, `pythonwoman`, `treeman` |
+| Weapons | `w_curved`, `w_dagger`, `w_ube`, `w_shield`, `w_obejili`, `w_club`, `w_bow`, `w_broad` |
+| Animals | `goat`, `cow`, `duiker`, `dog`, `catfish`, `stork`, `parrot` (the birds are the three.js example models, MIT licence) |
+| Props | `wall-fire-torch`, `hand-torch`, `fruit-whole-and-half`, `serpent-tailed-woman`, `python-wrapped-woman`, `voices`, `stall-corn`, `stall-suya`, `stall-mat`, `shade-tree`, `fruit-tree-wide`, `fruit-tree-tall`, `crop-bed-green`, `crop-bed-ripe` |
