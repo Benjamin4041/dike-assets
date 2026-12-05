@@ -12,4 +12,5 @@ textures up to 2048 px). Rigs and animations are kept.
 | Enemies | `warrior`, `witch`, `bigsword`, `dualsword`, `mace`, `serpentwoman`, `pythonwoman`, `treeman` |
 | Weapons | `w_curved`, `w_dagger`, `w_ube`, `w_shield`, `w_obejili`, `w_club`, `w_bow`, `w_broad` |
 | Animals | `goat`, `cow`, `duiker`, `dog`, `catfish`, `stork`, `parrot` (the birds are the three.js example models, MIT licence) |
+| Village and market (compressed with gltfpack from meshoptimizer: meshopt geometry, JPEG textures up to 2048 px) | `hut`, `market-tables`, `market-stalls`, `shrine-tree` |
 | Props | `wall-fire-torch`, `hand-torch`, `fruit-whole-and-half`, `serpent-tailed-woman`, `python-wrapped-woman`, `voices`, `stall-corn`, `stall-suya`, `stall-mat`, `shade-tree`, `fruit-tree-wide`, `fruit-tree-tall`, `crop-bed-green`, `crop-bed-ripe` |
